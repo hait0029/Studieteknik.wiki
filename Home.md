@@ -5,3 +5,4 @@
 
 * [Italic and bold](https://github.com/hait0029/Studieteknik/wiki/Italic-and-bold)
 * [Headers](https://github.com/hait0029/Studieteknik/wiki/Headers)
+* [Links](https://github.com/hait0029/Studieteknik/wiki/Links)
