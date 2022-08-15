@@ -7,4 +7,4 @@
 * [Headers](https://github.com/hait0029/Studieteknik/wiki/Headers)
 * [Links](https://github.com/hait0029/Studieteknik/wiki/Links)
 * [Images](https://github.com/hait0029/Studieteknik/wiki/Images)
-* 
+* [Blockquotes](https://github.com/hait0029/Studieteknik/wiki/Blockquotes)
