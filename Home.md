@@ -1,4 +1,4 @@
 # Studieteknik
-### Målpind: [Se målpind](https://tec.itslearning.com/ContentArea/ContentArea.aspx?LocationType=1&LocationID=258838)
+### Målpind: [Se målpind](https://github.com/hait0029/Studieteknik/wiki/M%C3%A5lpind)
 
 ### Mark Down: [Tutorial]( https://www.markdowntutorial.com/)
