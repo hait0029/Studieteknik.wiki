@@ -1,1 +1,1 @@
-* ![Italic and bold](italic and bold.PNG)
+![Italic and bold](italic and bold.PNG)
