@@ -3,4 +3,4 @@
 
 ### Mark Down: [Tutorial]( https://www.markdowntutorial.com/)
 
-* 
+* [Italic and bold](https://github.com/hait0029/Studieteknik/wiki/Italic-and-bold)
