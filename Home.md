@@ -9,3 +9,4 @@
 * [Images](https://github.com/hait0029/Studieteknik/wiki/Images)
 * [Blockquotes](https://github.com/hait0029/Studieteknik/wiki/Blockquotes)
 * [Lists](https://github.com/hait0029/Studieteknik/wiki/Lists)
+* [Paragraph](https://github.com/hait0029/Studieteknik/wiki/Paragraph)
