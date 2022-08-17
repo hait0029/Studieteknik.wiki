@@ -15,3 +15,4 @@
 
 ### Softwareudviklingsmodel:
 * [vandfaldmodellen](https://github.com/hait0029/Studieteknik/wiki/vandfaldmodellen)
+* [Agile](https://github.com/hait0029/Studieteknik/wiki/Agile)
