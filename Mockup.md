@@ -1,0 +1,5 @@
+![Vælg MockUp](https://user-images.githubusercontent.com/73159693/185357157-90a4a278-4ebd-4d0f-af55-2cb6637e3eab.PNG)
+![Elev Mockup](https://user-images.githubusercontent.com/73159693/185357161-95f4afa9-2cf6-40a6-842a-f1a36bd4e602.PNG)
+![Fag mockup](https://user-images.githubusercontent.com/73159693/185357166-46962662-cc94-485c-b609-22b581feee3c.PNG)
+![Lære Mockup](https://user-images.githubusercontent.com/73159693/185357170-208e0a19-114b-46ec-bf06-668e28f1266b.PNG)
+![ValgtFag](https://user-images.githubusercontent.com/73159693/185357172-0a9dcb9b-d6e6-4cc1-8704-14bc3ec4fe0a.PNG)
