@@ -19,6 +19,5 @@
 
 ### Wireframes/Mockups/UseCase
 
-[WireFrame](https://github.com/hait0029/Studieteknik/wiki/Wireframe)
-
-[Mockup](https://github.com/hait0029/Studieteknik/wiki/Mockup)
+* [WireFrame](https://github.com/hait0029/Studieteknik/wiki/Wireframe)
+* [Mockup](https://github.com/hait0029/Studieteknik/wiki/Mockup)
