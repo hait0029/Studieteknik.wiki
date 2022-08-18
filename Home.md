@@ -18,3 +18,5 @@
 * [Agile](https://github.com/hait0029/Studieteknik/wiki/Agile)
 
 ### Wireframes/Mockups/UseCase
+
+[WireFrame](https://github.com/hait0029/Studieteknik/wiki/Wireframe)
